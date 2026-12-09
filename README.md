@@ -106,4 +106,27 @@ There are still things that need more work:
 The app should not be used for real navigation or decisions where
 someone’s safety depends on the result.
 
+## Reference
+
+A.R.E.S. is a part of the NASA 2026 sapce apps. This is a refined version, NOT the final version we sent in the 15.11.2026. This version is from 09.12.2026!
+Data is from NASA:
+
+- `https://astrogeology.usgs.gov/search/map/mars-2020-jezero-crater-landing-site-products`
+- `https://trek.nasa.gov/mars/#v=0.1&x=77.44469515289282&y=18.468089904727517&z=12&p=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A104905&d=&l=JEZ_ctx_B_soc_008_orthoMosaic_6m_Eqc_latTs0_lon0%2Ctrue%2C1&locale=&b=mars&e=77.2249685944915%2C18.35608085835497%2C77.66442171129414%2C18.580098951100062&sfz=&w=`
+- `https://science.nasa.gov/mission/mars-2020-perseverance/science/`
+- `https://marsoweb.nas.nasa.gov/hirise/`
+- `https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/mars2020_trn/HiRISE/index.html`
+- `https://astrogeology.usgs.gov/search/map/mars_viking_global_color_mosaic_925m`
+- `https://pubmed.ncbi.nlm.nih.gov/17277604/`
+- `https://usgs.maps.arcgis.com/apps/webappviewer/index.html?id=a0ae4b521f7a4a6ca2cf0f0c551d5293`
+- `https://astrogeology-usgs.hub.arcgis.com/pages/interactive-maps-mars`
+- `https://www-mars.lmd.jussieu.fr/mcd_python/cgi-bin/mcdcgi.py?var1=t&var2=none&var3=none&var4=none&datekeyhtml=1&ls=22.1&localtime=0.&year=2026&month=11&day=15&hours=8&minutes=43&seconds=55&julian=2461359.8638310186&martianyear=39&sol=45&latitude=all&longitude=all&altitude=10.&zkey=3&spacecraft=none&isfixedlt=off&dust=1&hrkey=1&averaging=off&animation=off&animframes=12&dpi=80&islog=off&colorm=jet&minval=&maxval=&proj=cyl&palt=&plon=&plat=&trans=&iswind=off&istherepoint=on&latpoint=18.43&lonpoint=77.40`
+- `https://www-mars.lmd.jussieu.fr/mcd_python/txt/69618802c7fb03497e3a69c82d38c0e3.txt`
+- `https://www.esa.int/media/new-topographic-map-of-jezero-crater-mars-2020-s-future-home`
+- `https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/mars2020_trn/HiRISE/index.html`
+- `Hart, P. E., Nilsson, N. J., & Raphael, B. (1968).
+*A Formal Basis for the Heuristic Determination of Minimum Cost Paths.*
+IEEE Transactions on Systems Science and Cybernetics, 4(2), 100–107.
+https://doi.org/10.1109/TSSC.1968.300136`
+
 
