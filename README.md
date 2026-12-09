@@ -106,7 +106,4 @@ There are still things that need more work:
 The app should not be used for real navigation or decisions where
 someone’s safety depends on the result.
 
-## Copyright and third-party material
-
-Copyright © 2026 theONcompany.
 
