@@ -109,13 +109,4 @@ someone’s safety depends on the result.
 ## Copyright and third-party material
 
 Copyright © 2026 theONcompany.
-All rights reserved in original material owned by the copyright holder.
 
-The copyright notice is in `COPYRIGHT.txt`.
-It does not give the project an open-source license.
-
-Maps, datasets and software from other creators keep their own terms.
-These are covered in `THIRD_PARTY_NOTICES.md`.
-
-Before sharing the complete project publicly, the permissions for
-redistributing the included maps and data need to be confirmed.
